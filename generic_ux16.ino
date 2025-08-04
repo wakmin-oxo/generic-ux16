@@ -1,5 +1,7 @@
 // arduino-pico 4.4.4
-#define RX_BUFFERSIZE 1024
+#define SERIAL_RX_BUFFER_SIZE 256 // 希望するRXバッファサイズ
+#define SERIAL_TX_BUFFER_SIZE 256 // 希望するTXバッファサイズ
+#include <Arduino.h> // この行は、#defineステートメントの*後*にあること
 
 #include <Adafruit_TinyUSB.h>
 #include <Adafruit_NeoPixel.h>
